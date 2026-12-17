@@ -1,3 +1,5 @@
+![Luciano Quaresma. Dados confiáveis. Indicadores claros. Decisões melhores.](banner.svg)
+
 # Luciano Quaresma
 
 **BI, governança de dados e desenvolvimento de produtos**
