@@ -26,13 +26,29 @@ Atuo como analista sênior de BI e dados, do levantamento de requisitos à suste
 
 ## Tecnologias
 
+![Ícones de TypeScript, JavaScript, C#, .NET, HTML, CSS, React, Node.js, MySQL, Power BI, Git e Docker](vitrine/06-icones.svg)
+
 ![Stack organizada em dados e BI, backend, interfaces web e engenharia](vitrine/04-stack.svg)
+
+## Linguagens mais usadas
+
+![HTML: 45,1%; TypeScript: 18,6%; JavaScript: 13,7%; C#: 12,4%; PHP: 4,4%; Outras: 5,8%](vitrine/07-linguagens.svg)
+
+Média das porcentagens exibidas pelo GitHub na branch principal de **Q2Booker, Q2 Business e Q2 FinPlan**, com peso igual. Exclui documentação, especificações, arquivo legado e branches ainda não integradas. Não é uma soma dos bytes de todos os repositórios.
+
+## Contribuições no GitHub
+
+![Calendário de contribuições: 125 contribuições em 25 dias ativos](vitrine/08-contribuicoes.svg)
+
+![Contribuições em 3D: altura proporcional à contagem diária; maior sequência de 5 dias](vitrine/09-contribuicoes-3d.svg)
+
+Retrato de **17/12/2026**. O calendário inclui contribuições privadas elegíveis que o GitHub exibe de forma anônima. Sem nomes de repositórios adicionais, commits, mensagens ou código. [Ver calendário atualizado no perfil](https://github.com/Q2SQuaresma#js-contribution-activity-description).
 
 ## Portfólio em números
 
 ![Sete iniciativas: quatro em destaque e três no laboratório](vitrine/05-portfolio.svg)
 
-Os repositórios dos projetos continuam privados.
+**Código privado, em qualquer estágio.** Os cards descrevem iniciativas em desenvolvimento, protótipos, site, especificações e arquitetura de referência, sem abrir os repositórios. O Q2Booker legado é uma referência histórica arquivada, não um projeto em desenvolvimento.
 
 <details>
 <summary>Versão em texto: projetos, estágios e tecnologias</summary>
