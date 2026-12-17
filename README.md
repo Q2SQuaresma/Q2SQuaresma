@@ -16,11 +16,65 @@ Na Q2 Tecnologia, desenvolvo produtos para problemas concretos de operação, pl
 
 ## Projetos em destaque
 
-- **Q2Booker** · Agendamento para negócios de serviços, com gestão de horários, equipes e unidades.
-- **Q2FinPlan** · Protótipo de planejamento financeiro pessoal para organizar receitas, despesas e metas.
-- **Q2 Orchestrator** · Projeto de orquestração de agentes, com foco em rastreabilidade e controle da execução.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Q2Booker</h3>
+<p><strong>EM DESENVOLVIMENTO</strong></p>
+<p>Agendamento para negócios de serviços, com gestão de horários, equipes e unidades.</p>
+<p><code>.NET 8</code> <code>React 18</code> <code>TypeScript</code> <code>MySQL 8</code> <code>Hangfire</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>Q2 FinPlan</h3>
+<p><strong>PROTÓTIPO PWA</strong></p>
+<p>Planejamento financeiro pessoal para organizar receitas, despesas e metas.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PWA</code></p>
+<p><sub>Evolução planejada: ASP.NET Core, MySQL e React/TypeScript.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Q2 Orchestrator</h3>
+<p><strong>EM DESENVOLVIMENTO</strong></p>
+<p>Orquestração de agentes de engenharia com foco em rastreabilidade e controle da execução.</p>
+<p><code>TypeScript</code> <code>Node.js</code> <code>Zod</code> <code>Vitest</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>Q2 Business</h3>
+<p><strong>SITE INSTITUCIONAL</strong></p>
+<p>Vitrine digital da Q2 Tecnologia, com portfólio, serviços e conteúdo.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<p><sub><a href="https://q2.business/">Visitar q2.business ↗</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Q2 Platform</h3>
+<p><strong>ARQUITETURA DE REFERÊNCIA</strong></p>
+<p>Padrões de arquitetura, governança e integração do ecossistema Q2.</p>
+<p><code>C#</code> <code>ASP.NET Core</code> <code>MySQL</code></p>
+<p><sub>Padrão documentado, não um serviço em execução.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>Q2 Track</h3>
+<p><strong>EM ESPECIFICAÇÃO</strong></p>
+<p>Rastreamento e gestão veicular. A implementação depende da validação da integração de telemetria.</p>
+<p><code>ASP.NET Core</code> <code>MySQL</code></p>
+<p><sub>Stack de referência, não implementada.</sub></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>Q2 VisionOps</h3>
+<p><strong>EM DISCOVERY</strong></p>
+<p>Estudo de visão computacional para gerar indicadores de operação em estabelecimentos.</p>
+<p><code>Python</code> <code>OpenCV</code> <code>ASP.NET Core</code> <code>React</code> <code>TypeScript</code></p>
+<p><sub>Stack proposta; banco em avaliação.</sub></p>
+</td>
+</tr>
+</table>
 
-Os repositórios desses produtos permanecem privados.
+Os cards mostram o portfólio sem expor os repositórios privados. As tecnologias propostas estão identificadas como tal.
 
 ## Tecnologias e práticas
 
