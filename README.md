@@ -8,11 +8,22 @@ Dados confiáveis. Indicadores claros. Decisões melhores.
 
 [Q2 Tecnologia](https://q2.business/) · [LinkedIn](https://www.linkedin.com/in/lucianoquaresma/)
 
-## Minha atuação
+## Sobre mim
 
-![Atuação: BI e dados, governança e desenvolvimento de produtos](vitrine/01-atuacao.svg)
+Transformo regras de negócio em indicadores que a liderança consegue conferir e usar. Trabalho do levantamento à sustentação, com Power BI, SQL e governança. Na Q2, levo essa experiência para produtos de operação, planejamento e automação.
 
-Atuo como analista sênior de BI e dados, do levantamento de requisitos à sustentação. Na Q2 Tecnologia, aplico essa experiência a produtos de operação, planejamento e automação.
+![Perfil profissional: atuação, formação, projetos Q2, estudos e idiomas](vitrine/01-atuacao.svg)
+
+<details>
+<summary>Ler resumo profissional em texto</summary>
+
+- **Atuação:** BI executivo, governança e indicadores financeiros.
+- **Formação:** Especialização em Analytics e Business Intelligence · PUC Minas.
+- **Na q2:** Q2Booker, Q2 FinPlan e Q2 Orchestrator em evolução.
+- **Em estudo:** Databricks SQL, Lakehouse e engenharia de agentes de IA.
+- **Idiomas:** Português · inglês intermediário, com foco em leitura técnica.
+
+</details>
 
 ## Projetos em destaque
 
