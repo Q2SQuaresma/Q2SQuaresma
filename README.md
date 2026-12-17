@@ -8,13 +8,36 @@ Dados confiáveis. Indicadores claros. Decisões melhores.
 
 [Q2 Tecnologia](https://q2.business/) · [LinkedIn](https://www.linkedin.com/in/lucianoquaresma/)
 
-## O que eu faço
+## Minha atuação
 
-Atuo como analista sênior de BI e dados, do levantamento de requisitos à sustentação. Traduzo regras de negócio em indicadores rastreáveis e modelos analíticos que as equipes conseguem entender, validar e usar.
+![Atuação: BI e dados, governança e desenvolvimento de produtos](vitrine/01-atuacao.svg)
 
-Na Q2 Tecnologia, desenvolvo produtos para problemas concretos de operação, planejamento e automação.
+Atuo como analista sênior de BI e dados, do levantamento de requisitos à sustentação. Na Q2 Tecnologia, aplico essa experiência a produtos de operação, planejamento e automação.
 
 ## Projetos em destaque
+
+![Q2Booker, Q2 FinPlan, Q2 Orchestrator e Q2 Business com seus estágios e tecnologias](vitrine/02-projetos.svg)
+
+[Visitar o site da Q2 Tecnologia ↗](https://q2.business/)
+
+## Laboratório Q2
+
+![Q2 Platform, Q2 Track e Q2 VisionOps: arquitetura de referência e soluções em especificação](vitrine/03-laboratorio.svg)
+
+## Tecnologias
+
+![Stack organizada em dados e BI, backend, interfaces web e engenharia](vitrine/04-stack.svg)
+
+## Portfólio em números
+
+![Sete iniciativas: quatro em destaque e três no laboratório](vitrine/05-portfolio.svg)
+
+Os repositórios dos projetos continuam privados.
+
+<details>
+<summary>Versão em texto: projetos, estágios e tecnologias</summary>
+
+### Projetos em destaque
 
 <table>
 <tr>
@@ -76,8 +99,10 @@ Na Q2 Tecnologia, desenvolvo produtos para problemas concretos de operação, pl
 
 Os cards mostram o portfólio sem expor os repositórios privados. As tecnologias propostas estão identificadas como tal.
 
-## Tecnologias e práticas
+### Tecnologias e práticas
 
 - **Dados e BI:** Power BI, DAX, Power Query, SQL Server, ETL e modelagem dimensional.
 - **Engenharia de produtos:** .NET, React, TypeScript e MySQL.
 - **Governança:** documentação de regras, rastreabilidade de indicadores e validação de entregas.
+
+</details>
